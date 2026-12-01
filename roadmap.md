@@ -13,4 +13,8 @@
 - [ ] MFA management and email verification/recovery delivery checks — remaining account-flow work, not verified.
 - [ ] Structured meal extraction and image/PDF verification — remaining meal-flow work, not verified.
 - [ ] Cross-user and administrator permission regression checks — remaining verification, not claimed complete.
-- [ ] Automatic meal photo consent, camera/shortcut capture, private structured analysis and end-to-end verification.
+- [x] Browser-local meal photo consent, camera/shortcut capture, immediate thread photo insertion, reload persistence and mobile verification (16 tests passed).
+- [ ] Automatic structured meal analysis and multi-agent review — awaiting user choice of AI service before any automatic spending.
+- [x] Preserved existing design; added Snap Meal controls and locally saved voluntary connector preferences with honest disconnected states.
+- [ ] Clerk sign-in and full browser-storage account transition — requires Clerk publishable key and provider configuration; existing accounts and records retained.
+- [ ] GitHub repository writes and incoming health integrations — require per-user provider authorization and a secure receiving service; browser storage cannot receive webhooks or safely hold provider secrets.

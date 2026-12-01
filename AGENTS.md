@@ -36,3 +36,4 @@ use the editor.
 - Use public workspace shells with inline sign-in; every private read and mutation is authenticated server-side or protected by owner-scoped RLS.
 - Keep external sync destinations server-allowlisted; never fetch arbitrary user-supplied URLs.
 - Parse routine timing with cron-parser in UTC and use one hourly managed callback; disabling routines on AI gateway failures prevents repeated automatic spending.
+- Keep new meal photo drafts and connector preferences in account-scoped browser storage; do not store OAuth tokens or webhook credentials in localStorage, and retain existing account data until Clerk is configured.

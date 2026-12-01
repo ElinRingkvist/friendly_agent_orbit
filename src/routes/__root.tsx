@@ -11,6 +11,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import { SessionProvider } from "@/components/workspace/session";
+import {MealCaptureProvider} from "@/components/workspace/meal-capture";
 import { Button } from "@/components/ui/button";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -126,7 +127,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <SessionProvider><Outlet /></SessionProvider>
+      <SessionProvider><MealCaptureProvider><Outlet /></MealCaptureProvider></SessionProvider>
     </QueryClientProvider>
   );
 }
