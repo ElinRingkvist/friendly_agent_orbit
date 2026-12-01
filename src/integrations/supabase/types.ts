@@ -23,6 +23,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           auto_analyze_meals?: boolean
           marketing_consent?: boolean
@@ -51,6 +52,7 @@ export type Database = {
           result: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -86,7 +88,7 @@ export type Database = {
           conversation_id: string
           created_at: string
           fats: number
-          food_items: Json
+          food_items: NonNullable<Json>
           id: string
           photo_path: string
           protein: number
@@ -94,13 +96,14 @@ export type Database = {
           uncertainty: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           calories: number
           carbs: number
           conversation_id: string
           created_at?: string
           fats: number
-          food_items: Json
+          food_items: NonNullable<Json>
           id?: string
           photo_path: string
           protein: number
@@ -114,7 +117,7 @@ export type Database = {
           conversation_id?: string
           created_at?: string
           fats?: number
-          food_items?: Json
+          food_items?: NonNullable<Json>
           id?: string
           photo_path?: string
           protein?: number
@@ -137,21 +140,22 @@ export type Database = {
           auth_user_id: string | null
           email: string
           original_user_id: string
-          profile_data: Json
+          profile_data: NonNullable<Json>
           verified_at: string | null
         }
+        ComputedFields: never
         Insert: {
           auth_user_id?: string | null
           email: string
           original_user_id: string
-          profile_data?: Json
+          profile_data?: NonNullable<Json>
           verified_at?: string | null
         }
         Update: {
           auth_user_id?: string | null
           email?: string
           original_user_id?: string
-          profile_data?: Json
+          profile_data?: NonNullable<Json>
           verified_at?: string | null
         }
         Relationships: []
@@ -162,6 +166,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role?: Database["public"]["Enums"]["app_role"]
@@ -177,16 +182,17 @@ export type Database = {
       workspace_records: {
         Row: {
           created_at: string
-          data: Json
+          data: NonNullable<Json>
           entity: string
           id: string
           original_id: string | null
           owner_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           entity: string
           id?: string
           original_id?: string | null
@@ -195,7 +201,7 @@ export type Database = {
         }
         Update: {
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           entity?: string
           id?: string
           original_id?: string | null
@@ -232,7 +238,7 @@ export type Database = {
         Args: { search_term: string }
         Returns: {
           created_at: string
-          data: Json
+          data: NonNullable<Json>
           entity: string
           id: string
           original_id: string | null
