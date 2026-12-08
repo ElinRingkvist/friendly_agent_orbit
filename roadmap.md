@@ -16,5 +16,5 @@
 - [x] Browser-local meal photo consent, camera/shortcut capture, immediate thread photo insertion, reload persistence and mobile verification (16 tests passed).
 - [ ] Automatic structured meal analysis and multi-agent review — awaiting user choice of AI service before any automatic spending.
 - [x] Preserved existing design; added Snap Meal controls and locally saved voluntary connector preferences with honest disconnected states.
-- [ ] Clerk sign-in and full browser-storage account transition — requires Clerk publishable key and provider configuration; existing accounts and records retained.
+- [ ] Clerk sign-in switch — keys stored securely; awaiting confirmation to move accounts (existing email accounts and private data depend on current sign-in rules).
 - [ ] GitHub repository writes and incoming health integrations — require per-user provider authorization and a secure receiving service; browser storage cannot receive webhooks or safely hold provider secrets.
