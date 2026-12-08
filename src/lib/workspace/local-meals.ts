@@ -12,7 +12,7 @@ export function readPhotoConsent(scope:string){
  const parsed=photoConsent.safeParse(JSON.parse(localStorage.getItem(consentKey(scope))??'null'));
  return parsed.success?parsed.data:{asked:false,enabled:false};
 }
-export type LocalMealPhoto={id:string;scope:string;thread:string;name:string;createdAt:string;photo:Blob;automatic:boolean;status:'saved'|'awaiting-service'};
+export type LocalMealPhoto={id:string;scope:string;thread:string;name:string;createdAt:string;photo:Blob;automatic:boolean;status:'saved'|'awaiting-service'|'analyzing'|'analyzed'|'failed';result?:string};
 function openPhotos():Promise<IDBDatabase>{return new Promise((resolve,reject)=>{
  const request=indexedDB.open('workspace-private-photos',1);
  request.onupgradeneeded=()=>request.result.createObjectStore('photos',{keyPath:'id'});
