@@ -19,4 +19,4 @@
 - [x] Email/password retained; managed Google sign-in enabled and added.
 - [ ] GitHub sign-in — unsupported by the current Cloud account service; not implemented.
 - [x] GitHub Repository Sync card: push bio_learnings.md via user PAT from the browser (not live-tested with a real token).
-- [ ] AGPL-3.0 repository link — waiting on the repository URL.
+- [x] AGPL-3.0 repository link added to the GitHub card (https://github.com/ElinRingkvist/friendly_agent_orbit?tab=License-1-ov-file).
