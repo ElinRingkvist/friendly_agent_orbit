@@ -17,5 +17,6 @@
 - [x] Automatic meal analysis wired to the existing AI service (signed-in, consent-gated; not live-tested with a real photo).
 - [x] Preserved existing design; added Snap Meal controls and locally saved voluntary connector preferences with honest disconnected states.
 - [x] Email/password retained; managed Google sign-in enabled and added.
-- [ ] GitHub sign-in — unsupported by the current Cloud account service; not implemented. Clerk replacement is not authorized.
-- [ ] GitHub repository writes and incoming health integrations — require per-user provider authorization and a secure receiving service; browser storage cannot receive webhooks or safely hold provider secrets.
+- [ ] GitHub sign-in — unsupported by the current Cloud account service; not implemented.
+- [x] GitHub Repository Sync card: push bio_learnings.md via user PAT from the browser (not live-tested with a real token).
+- [ ] AGPL-3.0 repository link — waiting on the repository URL.
