@@ -2,6 +2,7 @@ import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 import { chatInput, safeAttachmentPath } from "./validation";
+import {SCAN_LIMIT_MESSAGE,scanLimitReached,utcDayStart} from './plans';
 import {mealAnalysis,mealJsonSchema,mealSummary} from './meal';
 
 export const sendMessage = createServerFn({method:"POST"}).middleware([requireSupabaseAuth]).inputValidator(chatInput).handler(async({data,context})=>{
@@ -14,6 +15,7 @@ export const sendMessage = createServerFn({method:"POST"}).middleware([requireSu
   }
   const previous=await context.supabase.from('execution_runs').select('record_id,result,status').eq('request_id',data.requestId).eq('owner_id',context.userId).maybeSingle();
   if(previous.error)throw new Error('Could not check request status.');
+  if(data.meal && !previous.data){const used=await context.supabase.from('meals').select('id',{count:'exact',head:true}).eq('user_id',context.userId).gte('created_at',utcDayStart());if(used.error)throw new Error('Could not check your daily scans.');if(scanLimitReached(used.count??0))throw new Error(SCAN_LIMIT_MESSAGE);}
   if(previous.data)return {conversationId:previous.data.record_id,result:previous.data.result??'This request has already started. No automatic retry was sent.'};
   let conversationId=data.conversationId;
   if(conversationId){

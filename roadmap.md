@@ -20,3 +20,4 @@
 - [ ] GitHub sign-in — unsupported by the current Cloud account service; not implemented.
 - [x] GitHub Repository Sync card: push bio_learnings.md via user PAT from the browser (not live-tested with a real token).
 - [x] AGPL-3.0 repository link added to the GitHub card (https://github.com/ElinRingkvist/friendly_agent_orbit?tab=License-1-ov-file).
+- [x] Free 10-scan daily limit enforced server-side with upgrade modal; Pro/Enterprise tiers with Typeform waitlist (no payments).
