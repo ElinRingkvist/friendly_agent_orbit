@@ -21,3 +21,5 @@
 - [x] GitHub Repository Sync card: push bio_learnings.md via user PAT from the browser (not live-tested with a real token).
 - [x] AGPL-3.0 repository link added to the GitHub card (https://github.com/ElinRingkvist/friendly_agent_orbit?tab=License-1-ov-file).
 - [x] Free 10-scan daily limit enforced server-side with upgrade modal; Pro/Enterprise tiers with Typeform waitlist (no payments).
+
+- [x] Simplified GitHub memory sync to one save-and-push action, removed duplicate setup, added token help and last-sync/file links; 21 tests passed and signed-in desktop/phone checks passed with simulated GitHub responses. Real GitHub authorization remains user-supplied.
