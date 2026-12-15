@@ -23,3 +23,4 @@
 - [x] Free 10-scan daily limit enforced server-side with upgrade modal; Pro/Enterprise tiers with Typeform waitlist (no payments).
 
 - [x] Simplified GitHub memory sync to one save-and-push action, removed duplicate setup, added token help and last-sync/file links; 21 tests passed and signed-in desktop/phone checks passed with simulated GitHub responses. Real GitHub authorization remains user-supplied.
+- [x] Token-based repository selection with manual entry and one save-and-sync action; pagination, listing failures and stale token results tested. Signed-in desktop/phone checks passed with simulated GitHub responses; real GitHub access remains user-supplied.

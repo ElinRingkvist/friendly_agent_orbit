@@ -39,3 +39,4 @@ use the editor.
 - Keep meal photo drafts and connector preferences in account-scoped browser storage; a user-supplied GitHub PAT may live only in account-scoped localStorage and is sent only to api.github.com (user request). Auth is built-in email/password + Google only; no Clerk.
 
 - GitHub memory sync uses one explicit browser action to save and push; paginate owner-scoped memory reads and never overwrite a repository file with an empty ledger. This prevents partial or accidental empty exports.
+- Repository choices are fetched directly from GitHub using the user's browser-held token, with pagination and stale-request cancellation; manual entry remains available when listing fails.

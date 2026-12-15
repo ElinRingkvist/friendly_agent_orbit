@@ -24,5 +24,5 @@ export function AccountMenu(){
   <DropdownMenuItem onSelect={()=>setUp(true)}><Gauge/>Pricing & Upgrade</DropdownMenuItem><DropdownMenuItem onSelect={()=>setRepo(true)}><Github/>Connect GitHub Repo</DropdownMenuItem><DropdownMenuSeparator/>
   <DropdownMenuItem asChild><Link to="/settings"><Settings/>Settings / Connectors</Link></DropdownMenuItem>
   <DropdownMenuItem onSelect={async()=>{await supabase.auth.signOut();window.location.assign('/')}}><LogOut/>Log out</DropdownMenuItem>
- </DropdownMenuContent></DropdownMenu><Dialog open={repo} onOpenChange={o=>{setRepo(o);if(!o)setGh(githubStatus(user.id))}}><DialogContent className="max-w-md"><DialogHeader><DialogTitle>Connect GitHub Repo</DialogTitle><DialogDescription>Verify a repository, then sync your memory to it.</DialogDescription></DialogHeader><GithubSync/></DialogContent></Dialog><UpgradeDialog open={up} onOpenChange={setUp}/></>;
+ </DropdownMenuContent></DropdownMenu><Dialog open={repo} onOpenChange={o=>{setRepo(o);if(!o)setGh(githubStatus(user.id))}}><DialogContent className="max-h-[85dvh] max-w-md overflow-y-auto"><DialogHeader><DialogTitle>Connect GitHub Repo</DialogTitle><DialogDescription>Choose a repository and sync your memory in one click.</DialogDescription></DialogHeader><GithubSync/></DialogContent></Dialog><UpgradeDialog open={up} onOpenChange={setUp}/></>;
 }
